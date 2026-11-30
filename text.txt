@@ -1,0 +1,6 @@
+Error: This is an error
+Error: This is another error
+Warning: Gwa Gwa
+Log: OOGA
+Error: Uh Oh
+Warning: Nuh uh;
